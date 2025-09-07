@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhantomCore.lua</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #4B0082, #000000);
+      color: white;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 2rem;
+    }
+    p {
+      font-size: 1.5rem;
+      margin-bottom: 3rem;
+    }
+    button {
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      background-color: #4B0082;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #330066;
+    }
+    #copyButton {
+      margin-right: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>PhantomCore.lua</h1>
+    <p>Unleash the shadows. Lua-powered control at your fingertips.</p>
+    <button id="copyButton">Copy Script</button>
+    <button id="discordButton">Join Discord</button>
+  </div>
+
+  <script>
+    document.getElementById('copyButton').addEventListener('click', function() {
+      const luaScript = `
+-- PhantomCore.lua
+-- Zeno's secret weapon for total control
+-- ... (Continue with the actual Lua script)
+`;
+
+      navigator.clipboard.writeText(luaScript);
+      alert('Script copied to clipboard!');
+    });
+
+    document.getElementById('discordButton').addEventListener('click', function() {
+      window.open('https://discord.com/invite/xeno', '_blank');
+    });
+  </script>
+</body>
+</html>
